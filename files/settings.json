@@ -41,6 +41,7 @@
     "html.format.indentInnerHtml": true,
     "html.format.wrapLineLength": 0,
     "update.mode": "none",
+    "window.autoDetectColorScheme": true,
     "workbench.editor.empty.hint": "hidden",
     "workbench.experimental.modernUI": true,
     "workbench.startupEditor": "newUntitledFile",
