@@ -11,42 +11,42 @@
 	message-commits = "!f() { git log --pretty=format:'%C(yellow)%h%Cblue%ad%Creset%s%Cgreen[%cn] %Cred%d' --decorate --date=short --grep=$1; }; f"
 	pull-all = "!git pull origin master; git submodule foreach git pull origin master"
 [branch]
-	autosetuprebase = always
-	sort = -committerdate
+	autosetuprebase = "always"
+	sort = "-committerdate"
 [column]
-	ui = auto
+	ui = "auto"
 [core]
-	autocrlf = input
-	editor = hx
-	pager = less -+F -R -S -+X -c
+	autocrlf = "input"
+	editor = "hx"
+	pager = "less -+F -R -S -+X -c"
 	precomposeunicode = false
 	trustctime = false
 [diff]
-	algorithm = histogram
-	colormoved = plain
+	algorithm = "histogram"
+	colormoved = "plain"
 	mnemonicprefix = true
 	renames = true
 [diff "bin"]
-	textconv = hexdump -v -C
+	textconv = "hexdump -v -C"
 [fetch]
 	all = true
 	prune = true
 	prunetags = true
 [filter "lfs"]
-	clean = git-lfs clean -- %f
-	process = git-lfs filter-process
+	clean = "git-lfs clean -- %f"
+	process = "git-lfs filter-process"
 	required = true
-	smudge = git-lfs smudge -- %f
+	smudge = "git-lfs smudge -- %f"
 [gpg]
-	format = ssh
+	format = "ssh"
 [gpg "ssh"]
-	defaultkeycommand = ssh-add -L
+	defaultkeycommand = "ssh-add -L"
 [include]
-	path = ~/.gitconfig.local
+	path = "~/.gitconfig.local"
 [init]
-	defaultbranch = master
+	defaultbranch = "master"
 [merge]
-	conflictstyle = zdiff3
+	conflictstyle = "zdiff3"
 [pull]
 	autostash = true
 	rebase = true
@@ -62,10 +62,10 @@
 	autoupdate = true
 	enabled = true
 [tag]
-	sort = version:refname
+	sort = "version:refname"
 [url "git@github.com:"]
-	insteadof = https://github.com/
+	insteadof = "https://github.com/"
 [user]
-	email = willfaught@users.noreply.github.com
-	name = Will Faught
-	signingkey = /Users/will/.ssh/id_rsa.pub
+	email = "willfaught@users.noreply.github.com"
+	name = "Will Faught"
+	signingkey = "/Users/will/.ssh/id_rsa.pub"
